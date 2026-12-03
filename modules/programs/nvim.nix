@@ -10,7 +10,7 @@
   den.aspects.nvim.homeManager =
     { pkgs, ... }:
     {
-      imports = [ inputs.nvf.homeManagerModules.default ];
+      imports = [ inputs.nvf.homeModules.default ];
       programs.nvf = {
         enable = true;
         settings.vim = {
